@@ -2,7 +2,7 @@
 
 CoSc 3081 Web Programming I - Assignment 1: Your First Website.
 
-A simple multi-page website about Ethiopian coffee, written in plain HTML only (no CSS, no JavaScript).
+A simple multi-page website about Ethiopian coffee, written in HTML and CSS (no JavaScript).
 
 ## Pages
 
@@ -14,6 +14,8 @@ A simple multi-page website about Ethiopian coffee, written in plain HTML only (
 
 ```
 index.html
+css/
+  style.css
 images/
   ethiopian-coffee.jpg
 pages/

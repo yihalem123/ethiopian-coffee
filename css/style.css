@@ -1,0 +1,231 @@
+/* Ethiopian Coffee - one stylesheet shared by all pages */
+
+:root {
+  --leaf: #1d4d3a;      /* coffee leaf green: header and headings */
+  --cherry: #a81c2b;    /* ripe coffee cherry: links and button */
+  --mist: #e6eff0;      /* highland mist: table header and footer */
+  --text: #2b1a12;      /* dark roast: body text */
+  --line: #7d8f8a;      /* borders */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: white;
+  color: var(--text);
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  font-kerning: none;   /* Gill Sans closes the gap after full stops */
+}
+
+/* Keep the content of every section in the same 800px column */
+header,
+nav,
+main,
+footer {
+  padding-left: max(20px, calc((100% - 800px) / 2));
+  padding-right: max(20px, calc((100% - 800px) / 2));
+}
+
+/* Header and navigation */
+header {
+  background-color: var(--leaf);
+  color: white;
+  padding-top: 48px;
+  padding-bottom: 24px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 9vw, 4.5rem);
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+header p {
+  margin: 12px 0 0;
+  font-size: 1.25rem;
+}
+
+nav {
+  background-color: var(--leaf);
+}
+
+nav ul {
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 10px 0;
+  border-bottom: 4px solid transparent;
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  border-bottom-color: white;
+}
+
+/* Main content */
+main {
+  padding-top: 16px;
+  padding-bottom: 56px;
+}
+
+h2 {
+  margin: 40px 0 8px;
+  color: var(--leaf);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+main p {
+  max-width: 65ch;
+  margin: 0 0 16px;
+}
+
+main ul {
+  margin: 0;
+  padding-left: 24px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 24px;
+}
+
+a {
+  color: var(--cherry);
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* The three rounds: each cup is weaker, so each row is lighter */
+.rounds {
+  margin: 0;
+  padding: 0;
+  list-style-position: inside;
+}
+
+.rounds li {
+  padding: 16px 20px;
+  font-size: 1.25rem;
+}
+
+.rounds li:nth-child(1) {
+  background-color: #3b1f14;
+  color: white;
+}
+
+.rounds li:nth-child(2) {
+  background-color: #7a4a2b;
+  color: white;
+}
+
+.rounds li:nth-child(3) {
+  background-color: #d3ae89;
+}
+
+/* Price table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  padding-bottom: 8px;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+th {
+  background-color: var(--mist);
+}
+
+/* Line the prices up on the right */
+th:last-child,
+td:last-child {
+  text-align: right;
+}
+
+/* Contact form */
+form {
+  max-width: 480px;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background-color: white;
+  color: var(--text);
+  font: inherit;
+}
+
+button {
+  padding: 10px 32px;
+  border: 0;
+  border-radius: 4px;
+  background-color: var(--cherry);
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #861420;
+}
+
+/* Clear outline for keyboard users */
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid #2f7fb5;
+  outline-offset: 2px;
+}
+
+nav a:focus-visible {
+  outline-color: white;
+}
+
+/* Footer */
+footer {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: var(--mist);
+}
+
+footer p {
+  margin: 0;
+}
